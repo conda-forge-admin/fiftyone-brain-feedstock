@@ -3,7 +3,6 @@ schema_version: 1
 context:
   name: fiftyone-brain
   version: "0.27.0"
-  python_min: "3.11"
 
 package:
   name: ${{ name|lower }}
